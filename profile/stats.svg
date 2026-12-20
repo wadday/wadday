@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Wadday hassan&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 13, Total Commits  : 7906, Total PRs: 720, Total PRs Merged: 693, Total PRs Reviewed: 3, Total Issues: 95, Contributed to (last year): 56</desc>
+        <desc id="descId">Total Stars Earned: 13, Total Commits  : 7907, Total PRs: 721, Total PRs Merged: 694, Total PRs Reviewed: 3, Total Issues: 95, Contributed to (last year): 56</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 80.94497183921624;
+        stroke-dashoffset: 80.94481081687007;
       }
     }
   
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >720</text>
+      >721</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged"
-      >693</text>
+      >694</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
